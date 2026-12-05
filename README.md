@@ -13,3 +13,6 @@
 - Luau | `Advanced`
 - C# | `Barebones`
 - Rust | `Barebones`
+
+### Learning
+C / C++ | `I need this for university lmao`
